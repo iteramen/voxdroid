@@ -139,14 +139,8 @@
     <string name="section_delivery_summary">No text field, or the field changed</string>
     <string name="section_cleanup_summary">The cleanup pass and its endpoint</string>
     <string name="section_languages_summary">Your languages, Gboard\'s language, lanes</string>
-    <string name="section_speech_icon" translatable="false">◉</string>
-    <string name="section_triggers_icon" translatable="false">⏻</string>
-    <string name="section_delivery_icon" translatable="false">⎘</string>
-    <string name="section_cleanup_icon" translatable="false">✦</string>
-    <string name="section_languages_icon" translatable="false">文</string>
     <string name="section_chevron" translatable="false">›</string>
     <string name="section_privacy">Privacy policy</string>
-    <string name="section_privacy_icon" translatable="false">ⓘ</string>
     <string name="privacy_policy_no_browser">No browser found. The privacy policy is at %1$s</string>
     <!-- docs/privacy.md on GitHub Pages; Play requires an in-app policy link. Blank hides the row. -->
     <string name="privacy_policy_url" translatable="false">https://iteramen.github.io/voxdroid/privacy</string>
