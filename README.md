@@ -144,8 +144,7 @@ same key preserve configuration automatically. See [installation and migration](
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE). For other licensing, write to
-byovox.licensing@gmail.com. Bug reports and ideas are welcome as
+[MIT](LICENSE). Bug reports and ideas are welcome as
 [issues](https://github.com/iteramen/voxdroid/issues); code contributions are not accepted
 ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
