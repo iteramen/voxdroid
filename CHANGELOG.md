@@ -3,6 +3,12 @@
 Notable changes per release. Each release is a tag; a signed APK, its `SHA256SUMS` and a
 build-provenance attestation are published from it on GitHub Releases.
 
+## Unreleased
+
+Changed
+- The APK no longer carries the Android build plugin's encrypted list of dependencies, which
+  F-Droid's scanner rejects. The Play bundle still includes it.
+
 ## 0.7.1 — 2026-11-28
 
 Changed
