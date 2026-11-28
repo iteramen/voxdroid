@@ -374,7 +374,8 @@ Languages), then a **Privacy policy** row.
 - [ ] each of the five section rows opens its page with its title in the toolbar, and Back returns
       to the main screen
 - [ ] everything in place (service on, microphone granted, endpoint reachable): the card reads
-      **Ready to dictate**; the endpoint line says `reachable` with the latency, then the host,
+      **Checking the server…** until the first probe answers, then **Server reachable**; the
+      endpoint line says `reachable` with the latency, then the host,
       and `plain http` after it for an `http://` host that is not loopback (Allow insecure (http)
       endpoints on); the triggers line names the triggers that are on; the button reads **Try a
       dictation** and opens a field — dictate into it with the volume-down hold or the

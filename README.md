@@ -67,8 +67,10 @@ first item:
 5. **Cleanup** (optional): an endpoint and a model. The pass does nothing until both are set, and
    on any failure the raw transcript is typed instead.
 
-When everything is in place the card turns green, reads **Ready to dictate**, and offers **Try a
-dictation**. While the screen is open, it checks every five seconds that the speech server answers.
+When everything is in place the card turns green, reads **Server reachable** once the speech
+server answers, and offers **Try a dictation**. While the screen is open, it checks every five
+seconds that the server answers. The check sends no token, so it does not prove the token or a
+transcription works: **Try a dictation** does.
 
 ## Dictate
 

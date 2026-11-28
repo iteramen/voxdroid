@@ -3,6 +3,18 @@
 Notable changes per release. Each release is a tag; a signed APK, its `SHA256SUMS` and a
 build-provenance attestation are published from it on GitHub Releases.
 
+## Unreleased
+
+Changed
+- The status card's headline reads **Server reachable** once the speech server answers, instead of
+  *Ready to dictate*, which the check could not promise: it sends no token, so it cannot tell
+  whether the token or a transcription works. Until the first answer it reads *Checking the
+  server…*.
+
+Fixed
+- The main page's menu icons are drawn icons, not characters from the phone's font. On a Pixel the
+  Triggers row showed an empty box, and TalkBack read each icon aloud.
+
 ## 0.7.0 — 2026-11-28
 
 Changed
