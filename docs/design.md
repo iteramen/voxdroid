@@ -45,7 +45,9 @@ interrupted restore can be retried from the encrypted file. It exports no audio,
 caption consent or Android grants. It adds no runtime dependency or exported component. Normal
 same-signer upgrades retain preferences without this path.
 
-Three activities and two accessibility services, the second only for Android's accessibility button
+The activities are the settings launcher, its section pages, Try, backup and restore, the dictation
+log, and the voice-message share target; the two accessibility services are the main one and, only
+for Android's accessibility button, voxdroid button
 ([AndroidManifest.xml](../app/src/main/AndroidManifest.xml)).
 Logic that needs no Android lives in plain functions and classes, so the JVM tests reach it.
 
@@ -92,8 +94,8 @@ delivery                    → insert, clipboard or drop (see Delivery)
 
 `Take.on` is the whole machine; a Trigger while Working is ignored. Each take has a number
 (`currentTake`, bumped by a start and a cancel); a result for any other take is dropped, and the
-worker asks `current` before each lane, `vad` or default-endpoint resend and before cleanup, so a
-cancelled take starts no new request beyond the one resend of an upload that got no status. The
+worker asks `current` before each lane, `vad` or default-endpoint resend, before the one resend of
+an upload that got no status, and before cleanup, so a cancelled take starts no new request. The
 audio is held in `Take.audio` from the stop until delivery, a cancel or a new take, never on disk.
 The start field is kept through an Error, so a Retry delivers into it.
 
