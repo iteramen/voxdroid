@@ -1,10 +1,10 @@
 # voxdroid
 
-voxdroid is an Android dictation app, made first for people whose hands hurt or do not obey (RSI,
-motor impairment) and for anyone who would rather talk than type. It runs as an accessibility
-service, so your own keyboard stays up: hold volume-down or tap the floating 🎤 control, speak,
-stop, and the text lands at the cursor. Your speech goes to a speech-to-text server you choose, never
-to one voxdroid runs. Its desktop sibling is [byovox](https://github.com/iteramen/byovox).
+voxdroid is an Android dictation app for anyone who would rather talk than type. It runs as an
+accessibility service, so your own keyboard stays up: hold volume-down or tap the floating 🎤
+control, speak, stop, and the text lands at the cursor. It also reads text on screen aloud and
+captions voice messages. Your speech goes to a speech-to-text server you choose, never to one
+voxdroid runs. Its desktop sibling is [byovox](https://github.com/iteramen/byovox).
 
 ## What you need
 
@@ -104,6 +104,20 @@ transcription works: **Try a dictation** does.
   *Tones on start and done* (on by default) beeps for the same moments, at *Tone volume (%)* (5 by
   default), and stays quiet while the phone is on silent or vibrate or Do Not Disturb is on.
 
+## Read aloud
+
+Open **Read aloud**, configure your TTS base URL (for example `http://<tailnet-host>:8770/v1`),
+model and voice, then enable it after reviewing the disclosure. With Kokoro, English can use
+`kokoro` and `af_bella`. Enable remote HTTP explicitly only when appropriate for your connection.
+Tap 🔊 on the floating control, then tap an outlined read-only text block. Tap 🔊 again to stop;
+leaving the source view or locking the phone also cancels. Drag either icon to move the control. 🎤 retains
+dictation and selected voice-note captions; volume-down still dictates. Read aloud needs no mic
+permission. Text and generated speech stay in memory on the phone; your server has its own policy.
+
+English is the first target. Hebrew and Russian settings are scaffolded, require supported voices,
+and refuse unconfigured language requests. Chunk routing uses dominant script, not language
+understanding; Latin-script text uses the English/default endpoint.
+
 ## Privacy in brief
 
 voxdroid has no server, account, analytics, advertising or crash reporting. Your dictation's audio
@@ -149,17 +163,3 @@ same key preserve configuration automatically. See [installation and migration](
 [MIT](LICENSE). Bug reports and ideas are welcome as
 [issues](https://github.com/iteramen/voxdroid/issues); code contributions are not accepted
 ([CONTRIBUTING.md](CONTRIBUTING.md)).
-
-## Read aloud
-
-Open **Read aloud**, configure your TTS base URL (for example `http://<tailnet-host>:8770/v1`),
-model and voice, then enable it after reviewing the disclosure. With Kokoro, English can use
-`kokoro` and `af_bella`. Enable remote HTTP explicitly only when appropriate for your connection.
-Tap 🔊 on the floating control, then tap an outlined read-only text block. Tap 🔊 again to stop;
-leaving the source view or locking the phone also cancels. Drag either icon to move the control. 🎤 retains
-dictation and selected voice-note captions; volume-down still dictates. Read aloud needs no mic
-permission. Text and generated speech stay in memory on the phone; your server has its own policy.
-
-English is the first target. Hebrew and Russian settings are scaffolded, require supported voices,
-and refuse unconfigured language requests. Chunk routing uses dominant script, not language
-understanding; Latin-script text uses the English/default endpoint.
