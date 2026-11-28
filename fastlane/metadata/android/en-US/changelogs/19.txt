@@ -1,0 +1,1 @@
+voxdroid is now open source under the MIT license, replacing PolyForm Noncommercial 1.0.0. The app itself is unchanged.
