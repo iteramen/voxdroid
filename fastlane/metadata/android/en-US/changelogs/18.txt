@@ -1,0 +1,1 @@
+With tones on, a dictation starts listening as soon as you trigger it. The microphone used to wait for the start tone to finish, about half a second over Bluetooth. The tone now plays as recording starts and is part of the recording.

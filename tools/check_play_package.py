@@ -3,7 +3,7 @@ import argparse
 from pathlib import Path
 import struct
 
-ROOT = Path(__file__).resolve().parents[1] / 'docs/play'
+ROOT = Path(__file__).resolve().parents[1] / 'fastlane/metadata/android/en-US'
 
 
 def png(path):
@@ -18,15 +18,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--submission', action='store_true')
     args = parser.parse_args()
-    for name, limit in [('title', 30), ('short-description', 80), ('full-description', 4000)]:
-        text = (ROOT/'listing/en-US'/f'{name}.txt').read_text(encoding='utf-8').strip()
+    for name, limit in [('title', 30), ('short_description', 80), ('full_description', 4000)]:
+        text = (ROOT/f'{name}.txt').read_text(encoding='utf-8').strip()
         assert 0 < len(text) <= limit, f'{name}: {len(text)} exceeds {limit}'
         print(f'{name}: {len(text)}/{limit}')
-    icon = ROOT/'assets/icon.png'
+    for log in (ROOT/'changelogs').glob('*.txt'):
+        assert len(log.read_bytes()) <= 500, f'{log}: over 500 bytes'
+    icon = ROOT/'images/icon.png'
     assert png(icon) == (512, 512, 8, 6), 'Icon must be 512x512 RGBA8'
     assert icon.stat().st_size <= 1024*1024, 'Icon exceeds 1 MiB'
-    assert png(ROOT/'assets/feature-graphic.png') == (1024, 500, 8, 2)
-    screenshots = list((ROOT/'assets/screenshots').glob('*.png'))
+    assert png(ROOT/'images/featureGraphic.png') == (1024, 500, 8, 2)
+    screenshots = list((ROOT/'images/phoneScreenshots').glob('*.png'))
     for shot in screenshots:
         w, h, depth, color = png(shot)
         assert depth == 8 and color == 2, f'{shot}: RGB8 required, no alpha'

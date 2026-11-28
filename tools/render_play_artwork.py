@@ -4,7 +4,7 @@ import math
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'docs/play/assets'
+OUT = ROOT / 'fastlane/metadata/android/en-US/images'
 
 
 def mic(draw, x, y, size):
@@ -40,7 +40,7 @@ def main():
     for i, line in enumerate(('Speak. Read. Listen.', 'Your keyboard. Your servers.')):
         d.text((376*scale, (242+i*45)*scale), line,
                font=ImageFont.truetype(str(font), 29*scale), fill='#c6d6df')
-    im.resize((1024, 500), Image.Resampling.LANCZOS).save(OUT/'feature-graphic.png')
+    im.resize((1024, 500), Image.Resampling.LANCZOS).save(OUT/'featureGraphic.png')
 
 
 if __name__ == '__main__':

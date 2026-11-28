@@ -10,8 +10,8 @@ account registration, submission, price or release rollout has been made.
 - Optional [Easy start guide](../easy-start.md) and in-app Groq preset. Reassess the Data safety
   transfer exception for this explicitly selected hosted provider; the preset is not reviewer access.
 
-- [English listing text](listing/en-US/full-description.txt), short description
-  and title. Accessibility is the primary purpose; external server setup and
+- [English listing text](../../fastlane/metadata/android/en-US/full_description.txt), short
+  description and title, in the fastlane layout IzzyOnDroid and F-Droid also read. Accessibility is the primary purpose; external server setup and
   app/language limitations are prominent. No bundled hosting or universal-app
   compatibility is promised.
 - [Data safety draft](data-safety.md), [accessibility declaration](accessibility-declaration.md),
@@ -19,7 +19,7 @@ account registration, submission, price or release rollout has been made.
   and [review access / demonstration plan](reviewer-access.md).
 - [Market snapshot](market-snapshot-2026-11-13.md): primary-source comparisons,
   payment models and implications. This does not select Voxdroid's price.
-- Store artwork and screenshot provenance: [assets](assets/README.md).
+- Store artwork and screenshot provenance: [artwork](artwork.md).
 - `tools/check_play_package.py` checks listing lengths and image dimensions.
   It does not certify policy compliance or pretend an unsigned AAB is uploadable.
 
