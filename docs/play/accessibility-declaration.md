@@ -9,8 +9,8 @@ and [launch checklist](launch-checklist.md) track the remaining submission steps
 
 ## Purpose
 
-voxdroid is a voice-input accessibility service for people whose hands hurt or do not obey: RSI,
-tendinitis, arthritis, motor impairment. Dictating instead of typing is the accommodation itself,
+voxdroid is a voice-input accessibility service for people with motor impairments and conditions
+that make typing difficult, such as RSI, tendinitis and arthritis. Dictating instead of typing is the accommodation itself,
 and the service puts it where the person already is: one gesture starts a dictation in the field
 they are typing in, with their own keyboard staying up, and the transcript lands at the cursor.
 General hands-free dictation for anyone else is a use of the same service, not a different one.
@@ -28,7 +28,7 @@ none, on the Triggers page:
 
 ## Who it is for
 
-- **RSI, tendinitis, arthritis — anything that makes typing hurt.** One hold of a hardware key or
+- **RSI, tendinitis, arthritis and other conditions that make typing difficult.** One hold of a hardware key or
   one tap of the floating 🎤 control starts dictation, with no keyboard to switch and no field to
   leave.
 - **Motor impairment.** Play's policy names the class: "Voice-based input systems which support
