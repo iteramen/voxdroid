@@ -1,0 +1,1 @@
+A packaging change for F-Droid: the APK no longer carries the build tool's encrypted list of dependencies. The app itself is unchanged.

@@ -3,7 +3,7 @@
 Notable changes per release. Each release is a tag; a signed APK, its `SHA256SUMS` and a
 build-provenance attestation are published from it on GitHub Releases.
 
-## Unreleased
+## 0.7.2 — 2026-11-28
 
 Changed
 - The APK no longer carries the Android build plugin's encrypted list of dependencies, which
