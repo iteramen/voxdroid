@@ -46,6 +46,11 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
+    // F-Droid's scanner rejects this encrypted block in a signed APK; Play reads it from the bundle.
+    dependenciesInfo {
+        includeInApk = false
+    }
+
     val keystorePropertiesFile = rootProject.file("keystore.properties")
     val keystoreProperties = Properties()
     val keystorePropertiesPresent = keystorePropertiesFile.exists()
