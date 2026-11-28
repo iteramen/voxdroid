@@ -141,7 +141,14 @@ class SettingsActivity : AppCompatActivity() {
         findViewById<MaterialCardView>(R.id.status_card).setCardBackgroundColor(card)
         findViewById<View>(R.id.status_dot).background?.mutate()?.setTint(dot)
         for (id in CARD_TEXTS) findViewById<TextView>(id).setTextColor(onCard)
-        findViewById<TextView>(R.id.status_head).setText(if (ready) R.string.status_ready else R.string.status_not_ready)
+        // The probe sends no token, so a green card claims only that the server answers, and only once it has.
+        findViewById<TextView>(R.id.status_head).setText(
+            when {
+                !ready -> R.string.status_not_ready
+                latest is Probe.Reachable -> R.string.status_ready
+                else -> R.string.status_checking
+            },
+        )
         findViewById<TextView>(R.id.status_endpoint).text = endpointLine()
         findViewById<TextView>(R.id.status_keyboard).text = keyboardLine()
         findViewById<TextView>(R.id.status_triggers).text = triggersLine()

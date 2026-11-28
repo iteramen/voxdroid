@@ -144,7 +144,8 @@
     <string name="privacy_policy_no_browser">No browser found. The privacy policy is at %1$s</string>
     <!-- docs/privacy.md on GitHub Pages; Play requires an in-app policy link. Blank hides the row. -->
     <string name="privacy_policy_url" translatable="false">https://iteramen.github.io/voxdroid/privacy</string>
-    <string name="status_ready">Ready to dictate</string>
+    <string name="status_ready">Server reachable</string>
+    <string name="status_checking">Checking the server…</string>
     <string name="status_not_ready">Not ready to dictate</string>
     <string name="status_label_endpoint">Endpoint</string>
     <string name="status_label_keyboard">Keyboard</string>
