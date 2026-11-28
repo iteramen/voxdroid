@@ -1,0 +1,1 @@
+The main page's menu icons are now drawn icons, so none show as an empty box. The status card says "Server reachable" when the speech server answers, since the check cannot tell whether a dictation will work.

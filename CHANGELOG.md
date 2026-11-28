@@ -3,7 +3,7 @@
 Notable changes per release. Each release is a tag; a signed APK, its `SHA256SUMS` and a
 build-provenance attestation are published from it on GitHub Releases.
 
-## Unreleased
+## 0.7.1 — 2026-11-28
 
 Changed
 - The status card's headline reads **Server reachable** once the speech server answers, instead of
