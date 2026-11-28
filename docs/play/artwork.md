@@ -20,14 +20,15 @@ Pixel 10 (Android 17, 1080 x 2424) from a signed GitHub release. The display was
 beyond Play's 2:1 aspect-ratio limit. The top of each frame is cropped off because it showed the
 phone's own notification icons; nothing else in them is edited.
 
-- `1.png`, `2.png`, `3.png`: 0.6.4 (`effb625`, versionCode 15), 2026-11-18, top 150 px cropped,
+- `1.png`, `2.png`: 0.6.4 (`effb625`, versionCode 15), 2026-11-18, top 150 px cropped,
   1080 x 2010.
   - `1.png`: the main page scrolled to the feature menu. The status card above the menu names
     the phone's own endpoint and is left out of the frame.
   - `2.png`: the Try page during a dictation, with the keyboard up and the recording pill
     showing its timer, Stop and cancel. The take was cancelled, so no audio was sent and there
     is no transcript.
-  - `3.png`: the Triggers page.
+- `3.png`: 0.6.7 (`c689457`, versionCode 18), 2026-11-28, top 150 px cropped, 1080 x 2010. The
+  Triggers page.
 - `4.png`: 0.6.7 (`c689457`, versionCode 18), 2026-11-28, top 270 px cropped (the status bar
   and the browser's tab strip), 1080 x 1890. The read-aloud picker over voxdroid's privacy policy
   in the browser, after a tap on the floating speaker: each readable text block outlined, and

@@ -3,7 +3,7 @@
 Notable changes per release. Each release is a tag; a signed APK, its `SHA256SUMS` and a
 build-provenance attestation are published from it on GitHub Releases.
 
-## Unreleased
+## 0.7.0 — 2026-11-28
 
 Changed
 - voxdroid is licensed under MIT, replacing PolyForm Noncommercial 1.0.0. Releases up to 0.6.7
