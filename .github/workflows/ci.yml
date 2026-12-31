@@ -21,7 +21,7 @@ jobs:
           persist-credentials: false
 
       - name: Gates from the binding
-        uses: iteramen/ouro/actions/gates@61b6d3ab105cde58952390ad2d9a06efe909ce2f # v1.12.1
+        uses: iteramen/ouro/actions/gates@41858ea28bb85a6e097ecd4c62235c93fa435fbc # v1.13.0
 
       - name: Handset test-helper checks (synthetic data only)
         run: python3 -m unittest discover -s tools -p 'test_caption_test_*.py'
